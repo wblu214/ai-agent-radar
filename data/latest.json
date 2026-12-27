@@ -1,6 +1,6 @@
 {
-  "updated_at_cst": "2026-12-27 19:01:27 CST",
-  "updated_at_utc": "2026-12-27T11:01:27Z",
+  "updated_at_cst": "2026-12-27 19:02:55 CST",
+  "updated_at_utc": "2026-12-27T11:02:55Z",
   "date": "2026-12-27",
   "tracks": [
     {
@@ -15,12 +15,12 @@
           "html_url": "https://github.com/yetone/alma",
           "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
           "language": "Go",
-          "stars": 6437,
+          "stars": 6438,
           "forks": 1024,
           "created_at": "2026-12-24",
           "age_days": 3,
-          "stars_per_day": 2179.9,
-          "delta_stars": null
+          "stars_per_day": 2179.5,
+          "delta_stars": 1
         },
         {
           "full_name": "wrong-nebula/sculta",
@@ -31,8 +31,8 @@
           "forks": 3080,
           "created_at": "2026-12-02",
           "age_days": 25,
-          "stars_per_day": 1615.8,
-          "delta_stars": null
+          "stars_per_day": 1615.7,
+          "delta_stars": 0
         },
         {
           "full_name": "Bndrwe/bob",
@@ -44,7 +44,7 @@
           "created_at": "2026-12-18",
           "age_days": 9,
           "stars_per_day": 503.1,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "future-agi/omega",
@@ -56,7 +56,7 @@
           "created_at": "2026-12-10",
           "age_days": 17,
           "stars_per_day": 374.7,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "microsoft/FreeHand",
@@ -68,31 +68,31 @@
           "created_at": "2026-11-17",
           "age_days": 40,
           "stars_per_day": 370.3,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "sai2fast/zword",
           "html_url": "https://github.com/sai2fast/zword",
           "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by th...",
           "language": "Rust",
-          "stars": 6794,
+          "stars": 6795,
           "forks": 852,
           "created_at": "2026-12-07",
           "age_days": 20,
           "stars_per_day": 336.9,
-          "delta_stars": null
+          "delta_stars": 1
         },
         {
           "full_name": "PopostAI/popost",
           "html_url": "https://github.com/PopostAI/popost",
           "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and Y...",
           "language": "TypeScript",
-          "stars": 11924,
+          "stars": 11925,
           "forks": 736,
           "created_at": "2026-11-19",
           "age_days": 38,
           "stars_per_day": 312.5,
-          "delta_stars": null
+          "delta_stars": 1
         },
         {
           "full_name": "amosblomqvist/learnharness",
@@ -104,7 +104,7 @@
           "created_at": "2026-10-16",
           "age_days": 72,
           "stars_per_day": 270.7,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "l0ng-ai/openidea",
@@ -116,7 +116,7 @@
           "created_at": "2026-10-21",
           "age_days": 67,
           "stars_per_day": 258.4,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "nexu-io/opengame",
@@ -128,7 +128,7 @@
           "created_at": "2026-11-25",
           "age_days": 32,
           "stars_per_day": 244.5,
-          "delta_stars": null
+          "delta_stars": 0
         }
       ]
     },
@@ -148,8 +148,8 @@
           "forks": 3080,
           "created_at": "2026-12-02",
           "age_days": 25,
-          "stars_per_day": 1615.8,
-          "delta_stars": null
+          "stars_per_day": 1615.7,
+          "delta_stars": 0
         },
         {
           "full_name": "heydamir/unslop",
@@ -161,7 +161,7 @@
           "created_at": "2026-10-29",
           "age_days": 59,
           "stars_per_day": 581.7,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "erkamyaman/rust-anything",
@@ -173,7 +173,7 @@
           "created_at": "2026-11-16",
           "age_days": 41,
           "stars_per_day": 452.0,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "wheresryan22/anatomy",
@@ -185,7 +185,7 @@
           "created_at": "2026-10-08",
           "age_days": 80,
           "stars_per_day": 415.2,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "janestreet/agent_skills",
@@ -197,7 +197,7 @@
           "created_at": "2026-11-03",
           "age_days": 54,
           "stars_per_day": 405.3,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "JuneYaooo/rea-video",
@@ -209,7 +209,7 @@
           "created_at": "2026-10-29",
           "age_days": 59,
           "stars_per_day": 377.2,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "lemomo-ai/lemo-opuscar",
@@ -221,19 +221,19 @@
           "created_at": "2026-09-26",
           "age_days": 92,
           "stars_per_day": 366.5,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "PopostAI/popost",
           "html_url": "https://github.com/PopostAI/popost",
           "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and Y...",
           "language": "TypeScript",
-          "stars": 11924,
+          "stars": 11925,
           "forks": 736,
           "created_at": "2026-11-19",
           "age_days": 38,
           "stars_per_day": 312.5,
-          "delta_stars": null
+          "delta_stars": 1
         },
         {
           "full_name": "google/elephant-goldfish-model",
@@ -245,7 +245,7 @@
           "created_at": "2026-09-13",
           "age_days": 105,
           "stars_per_day": 271.1,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "patch-gg/pixelfx",
@@ -257,7 +257,7 @@
           "created_at": "2026-10-30",
           "age_days": 58,
           "stars_per_day": 245.3,
-          "delta_stars": null
+          "delta_stars": 0
         }
       ]
     },
@@ -278,7 +278,7 @@
           "created_at": "2026-12-22",
           "age_days": 4,
           "stars_per_day": 97.9,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "pallavi-shekhar/ai-engineering-interview-questions-company-wise",
@@ -290,7 +290,7 @@
           "created_at": "2026-09-19",
           "age_days": 99,
           "stars_per_day": 23.2,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "Lanqiao-Luca/ai-java-workflow",
@@ -302,7 +302,7 @@
           "created_at": "2026-11-01",
           "age_days": 56,
           "stars_per_day": 14.0,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "RubenTorney/tarkh",
@@ -314,7 +314,7 @@
           "created_at": "2026-12-01",
           "age_days": 26,
           "stars_per_day": 10.4,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "amitshekhariitbhu/ai-engineering-course",
@@ -326,7 +326,7 @@
           "created_at": "2026-09-23",
           "age_days": 95,
           "stars_per_day": 9.6,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "sailry/sailry-harness",
@@ -338,7 +338,7 @@
           "created_at": "2026-09-30",
           "age_days": 88,
           "stars_per_day": 6.6,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "amitshekhariitbhu/ai-engineer-roadmap",
@@ -350,7 +350,7 @@
           "created_at": "2026-09-20",
           "age_days": 98,
           "stars_per_day": 5.8,
-          "delta_stars": null
+          "delta_stars": 0
         },
         {
           "full_name": "bpx03/QEngine",
@@ -362,7 +362,7 @@
           "created_at": "2026-10-22",
           "age_days": 66,
           "stars_per_day": 5.8,
-          "delta_stars": null
+          "delta_stars": 0
         }
       ]
     }
