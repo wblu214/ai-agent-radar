@@ -1,0 +1,43 @@
+name: Daily AI Agent Radar
+
+on:
+  schedule:
+    # 10:00 CST (02:00 UTC) — primary daily run
+    - cron: "0 2 * * *"
+    # 18:00 CST (10:00 UTC) — evening refresh & reliability backup
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch fast-rising AI repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_radar.py
+
+      - name: Commit and push daily snapshot
+        run: |
+          git config user.name "殷商勇士"
+          git config user.email "wblu.eric@gmail.com"
+          git add README.md data/ archive/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            DATE_CST=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+            TIME_CST=$(TZ=Asia/Shanghai date +%H:%M)
+            git commit -m "chore(radar): daily AI trending snapshot (${DATE_CST} ${TIME_CST} CST)"
+            git push
+          fi
