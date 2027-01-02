@@ -1,7 +1,7 @@
 {
-  "updated_at_cst": "2027-01-02 15:45:32 CST",
-  "updated_at_utc": "2027-01-02T07:45:32Z",
-  "date": "2027-01-02",
+  "updated_at_cst": "2027-01-03 00:26:37 CST",
+  "updated_at_utc": "2027-01-02T16:26:37Z",
+  "date": "2027-01-03",
   "tracks": [
     {
       "id": "agent-harness",
@@ -15,120 +15,120 @@
           "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
           "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D...",
           "language": "Python",
-          "stars": 5568,
-          "forks": 282,
+          "stars": 6008,
+          "forks": 312,
           "created_at": "2026-12-30",
           "age_days": 3,
-          "stars_per_day": 2141.8,
-          "delta_stars": 368
+          "stars_per_day": 2028.7,
+          "delta_stars": 440
         },
         {
           "full_name": "wrong-nebula/sculta",
           "html_url": "https://github.com/wrong-nebula/sculta",
           "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,...",
           "language": "Rust",
-          "stars": 43865,
-          "forks": 3396,
+          "stars": 44203,
+          "forks": 3414,
           "created_at": "2026-12-02",
           "age_days": 31,
-          "stars_per_day": 1435.0,
-          "delta_stars": 212
+          "stars_per_day": 1429.2,
+          "delta_stars": 338
         },
         {
           "full_name": "yetone/alma",
           "html_url": "https://github.com/yetone/alma",
           "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
           "language": "Go",
-          "stars": 8646,
-          "forks": 1410,
+          "stars": 8710,
+          "forks": 1428,
           "created_at": "2026-12-24",
           "age_days": 9,
-          "stars_per_day": 980.6,
-          "delta_stars": 46
+          "stars_per_day": 948.9,
+          "delta_stars": 64
         },
         {
           "full_name": "lymvista/DeskDive",
           "html_url": "https://github.com/lymvista/DeskDive",
           "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscriptio...",
           "language": "Rust",
-          "stars": 7645,
-          "forks": 867,
+          "stars": 7694,
+          "forks": 871,
           "created_at": "2026-12-15",
           "age_days": 18,
-          "stars_per_day": 426.7,
-          "delta_stars": 51
+          "stars_per_day": 420.9,
+          "delta_stars": 49
         },
         {
           "full_name": "Bndrwe/bob",
           "html_url": "https://github.com/Bndrwe/bob",
           "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
           "language": "Python",
-          "stars": 5795,
-          "forks": 559,
+          "stars": 6027,
+          "forks": 576,
           "created_at": "2026-12-18",
-          "age_days": 14,
-          "stars_per_day": 401.0,
-          "delta_stars": 116
+          "age_days": 15,
+          "stars_per_day": 406.9,
+          "delta_stars": 232
         },
         {
           "full_name": "future-agi/omega",
           "html_url": "https://github.com/future-agi/omega",
           "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
           "language": "TypeScript",
-          "stars": 8681,
-          "forks": 184,
+          "stars": 8855,
+          "forks": 186,
           "created_at": "2026-12-10",
           "age_days": 23,
-          "stars_per_day": 377.2,
-          "delta_stars": 56
+          "stars_per_day": 378.8,
+          "delta_stars": 174
         },
         {
           "full_name": "microsoft/FreeHand",
           "html_url": "https://github.com/microsoft/FreeHand",
           "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freeh...",
           "language": "Python",
-          "stars": 15679,
-          "forks": 1367,
+          "stars": 15763,
+          "forks": 1378,
           "created_at": "2026-11-17",
           "age_days": 46,
-          "stars_per_day": 341.3,
-          "delta_stars": 56
+          "stars_per_day": 340.4,
+          "delta_stars": 84
         },
         {
           "full_name": "PopostAI/popost",
           "html_url": "https://github.com/PopostAI/popost",
           "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and Y...",
           "language": "TypeScript",
-          "stars": 14417,
-          "forks": 978,
+          "stars": 14569,
+          "forks": 988,
           "created_at": "2026-11-19",
           "age_days": 44,
-          "stars_per_day": 327.5,
-          "delta_stars": 83
+          "stars_per_day": 328.3,
+          "delta_stars": 152
         },
         {
           "full_name": "sai2fast/zword",
           "html_url": "https://github.com/sai2fast/zword",
           "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by th...",
           "language": "Rust",
-          "stars": 7572,
-          "forks": 970,
+          "stars": 7605,
+          "forks": 976,
           "created_at": "2026-12-07",
           "age_days": 26,
-          "stars_per_day": 290.9,
-          "delta_stars": 31
+          "stars_per_day": 288.1,
+          "delta_stars": 33
         },
         {
           "full_name": "amosblomqvist/learnharness",
           "html_url": "https://github.com/amosblomqvist/learnharness",
           "description": "Agent harness for learning difficult things.",
           "language": "TypeScript",
-          "stars": 20224,
-          "forks": 2362,
+          "stars": 20299,
+          "forks": 2368,
           "created_at": "2026-10-16",
           "age_days": 78,
-          "stars_per_day": 260.9,
-          "delta_stars": 49
+          "stars_per_day": 260.7,
+          "delta_stars": 75
         }
       ]
     },
@@ -144,120 +144,120 @@
           "html_url": "https://github.com/wrong-nebula/sculta",
           "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling,...",
           "language": "Rust",
-          "stars": 43865,
-          "forks": 3396,
+          "stars": 44203,
+          "forks": 3414,
           "created_at": "2026-12-02",
           "age_days": 31,
-          "stars_per_day": 1435.0,
-          "delta_stars": 212
+          "stars_per_day": 1429.2,
+          "delta_stars": 338
         },
         {
           "full_name": "heydamir/unslop",
           "html_url": "https://github.com/heydamir/unslop",
           "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
           "language": "JavaScript",
-          "stars": 36432,
-          "forks": 2453,
+          "stars": 36538,
+          "forks": 2463,
           "created_at": "2026-10-29",
           "age_days": 65,
-          "stars_per_day": 563.4,
-          "delta_stars": 105
-        },
-        {
-          "full_name": "erkamyaman/rust-anything",
-          "html_url": "https://github.com/erkamyaman/rust-anything",
-          "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill th...",
-          "language": "Rust",
-          "stars": 19163,
-          "forks": 1618,
-          "created_at": "2026-11-16",
-          "age_days": 47,
-          "stars_per_day": 409.3,
-          "delta_stars": 53
+          "stars_per_day": 561.9,
+          "delta_stars": 106
         },
         {
           "full_name": "janestreet/agent_skills",
           "html_url": "https://github.com/janestreet/agent_skills",
           "description": "Agent skills",
           "language": "-",
-          "stars": 24366,
-          "forks": 1763,
+          "stars": 24582,
+          "forks": 1775,
           "created_at": "2026-11-03",
           "age_days": 60,
-          "stars_per_day": 408.7,
-          "delta_stars": 241
+          "stars_per_day": 409.8,
+          "delta_stars": 216
+        },
+        {
+          "full_name": "erkamyaman/rust-anything",
+          "html_url": "https://github.com/erkamyaman/rust-anything",
+          "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill th...",
+          "language": "Rust",
+          "stars": 19221,
+          "forks": 1625,
+          "created_at": "2026-11-16",
+          "age_days": 47,
+          "stars_per_day": 407.4,
+          "delta_stars": 58
         },
         {
           "full_name": "wheresryan22/anatomy",
           "html_url": "https://github.com/wheresryan22/anatomy",
           "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems....",
           "language": "JavaScript",
-          "stars": 33734,
-          "forks": 2900,
+          "stars": 33766,
+          "forks": 2902,
           "created_at": "2026-10-08",
           "age_days": 86,
-          "stars_per_day": 392.7,
-          "delta_stars": 26
+          "stars_per_day": 391.4,
+          "delta_stars": 32
         },
         {
           "full_name": "JuneYaooo/rea-video",
           "html_url": "https://github.com/JuneYaooo/rea-video",
           "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open...",
           "language": "Python",
-          "stars": 23543,
-          "forks": 3249,
+          "stars": 23664,
+          "forks": 3272,
           "created_at": "2026-10-29",
           "age_days": 65,
-          "stars_per_day": 364.2,
-          "delta_stars": 75
+          "stars_per_day": 364.0,
+          "delta_stars": 121
         },
         {
           "full_name": "lemomo-ai/lemo-opuscar",
           "html_url": "https://github.com/lemomo-ai/lemo-opuscar",
           "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt pl...",
           "language": "JavaScript",
-          "stars": 35186,
-          "forks": 4686,
+          "stars": 35321,
+          "forks": 4698,
           "created_at": "2026-09-26",
           "age_days": 98,
-          "stars_per_day": 359.4,
-          "delta_stars": 72
+          "stars_per_day": 359.5,
+          "delta_stars": 135
         },
         {
           "full_name": "PopostAI/popost",
           "html_url": "https://github.com/PopostAI/popost",
           "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and Y...",
           "language": "TypeScript",
-          "stars": 14417,
-          "forks": 978,
+          "stars": 14569,
+          "forks": 988,
           "created_at": "2026-11-19",
           "age_days": 44,
-          "stars_per_day": 327.5,
-          "delta_stars": 83
+          "stars_per_day": 328.3,
+          "delta_stars": 152
         },
         {
           "full_name": "doorlessai/explainer-video",
           "html_url": "https://github.com/doorlessai/explainer-video",
           "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more)...",
           "language": "HTML",
-          "stars": 8687,
-          "forks": 1376,
+          "stars": 8876,
+          "forks": 1403,
           "created_at": "2026-12-06",
           "age_days": 27,
-          "stars_per_day": 323.6,
-          "delta_stars": 130
+          "stars_per_day": 326.3,
+          "delta_stars": 189
         },
         {
           "full_name": "google/elephant-goldfish-model",
           "html_url": "https://github.com/google/elephant-goldfish-model",
           "description": "Open-source plugin for designing and reviewing software with agents",
           "language": "Python",
-          "stars": 28858,
-          "forks": 2178,
+          "stars": 28895,
+          "forks": 2184,
           "created_at": "2026-09-13",
           "age_days": 111,
-          "stars_per_day": 260.8,
-          "delta_stars": 14
+          "stars_per_day": 260.3,
+          "delta_stars": 37
         }
       ]
     },
@@ -273,10 +273,10 @@
           "html_url": "https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise",
           "description": "Your Cheat Sheet For AI Engineering Interviews at Top AI Companies - Questions and Answers.",
           "language": "Markdown",
-          "stars": 2328,
+          "stars": 2329,
           "forks": 260,
           "created_at": "2026-09-19",
-          "age_days": 105,
+          "age_days": 106,
           "stars_per_day": 22.1,
           "delta_stars": 1
         },
@@ -286,11 +286,11 @@
           "description": "Local AI engine & coding stack for Qwen4-35B-A3B and NemoChonk Nano on 8–32 GB GPUs. Up to 1,542 tok/s on RTX 5090 an...",
           "language": "C++",
           "stars": 450,
-          "forks": 55,
+          "forks": 56,
           "created_at": "2026-12-04",
           "age_days": 29,
-          "stars_per_day": 15.7,
-          "delta_stars": 3
+          "stars_per_day": 15.5,
+          "delta_stars": 0
         },
         {
           "full_name": "Lanqiao-Luca/ai-java-workflow",
@@ -309,11 +309,11 @@
           "html_url": "https://github.com/RubenTorney/tarkh",
           "description": "Tarkh — Private On-Device Mobile AI Workspace & ARM64/Vulkan LLM Engine",
           "language": "C++",
-          "stars": 331,
+          "stars": 332,
           "forks": 35,
           "created_at": "2026-12-01",
           "age_days": 32,
-          "stars_per_day": 10.4,
+          "stars_per_day": 10.3,
           "delta_stars": 1
         },
         {
@@ -321,24 +321,24 @@
           "html_url": "https://github.com/amitshekhariitbhu/ai-engineering-course",
           "description": "AI Engineering Course - A free and complete AI Engineering Course to learn AI Engineering step by step - from Machine...",
           "language": "Markdown",
-          "stars": 944,
+          "stars": 947,
           "forks": 190,
           "created_at": "2026-09-23",
           "age_days": 101,
           "stars_per_day": 9.3,
-          "delta_stars": 2
+          "delta_stars": 3
         },
         {
           "full_name": "bpx03/QEngine",
           "html_url": "https://github.com/bpx03/QEngine",
           "description": "Fast open-source (MIT) LLM engine for NVIDIA RTX 3000/4000/5000 cards, Linux and Windows. Runs Mistral 5 Nano, Muse G...",
           "language": "C++",
-          "stars": 567,
-          "forks": 77,
+          "stars": 573,
+          "forks": 78,
           "created_at": "2026-10-22",
           "age_days": 72,
           "stars_per_day": 7.9,
-          "delta_stars": 7
+          "delta_stars": 6
         },
         {
           "full_name": "sailry/sailry-harness",
@@ -350,19 +350,19 @@
           "created_at": "2026-09-30",
           "age_days": 94,
           "stars_per_day": 6.2,
-          "delta_stars": 1
+          "delta_stars": 0
         },
         {
           "full_name": "amitshekhariitbhu/ai-engineer-roadmap",
           "html_url": "https://github.com/amitshekhariitbhu/ai-engineer-roadmap",
           "description": "AI Engineer Roadmap - A step-by-step AI Engineering roadmap to become an AI Engineer, with a blog for every topic.",
           "language": "Markdown",
-          "stars": 586,
-          "forks": 87,
+          "stars": 587,
+          "forks": 88,
           "created_at": "2026-09-20",
           "age_days": 104,
-          "stars_per_day": 5.7,
-          "delta_stars": 2
+          "stars_per_day": 5.6,
+          "delta_stars": 1
         }
       ]
     }
